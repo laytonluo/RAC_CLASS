@@ -11,6 +11,7 @@
 
 | 流水號 | 項目 | Prompt |
 | --- | --- | --- |
+| 00 | 環境檢查與回報給老師（安裝完成後執行） | [00-env-check.md](00-env-check.md) |
 | 03 | Git | [03-git.md](03-git.md) |
 | 04 | GitHub 帳號 | [04-github-clone-test.md](04-github-clone-test.md) |
 | 05 | Node.js | [05-nodejs.md](05-nodejs.md) |

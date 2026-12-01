@@ -5,6 +5,8 @@
 
 - 試算表版本：[checklist.xlsx](checklist.xlsx)、[checklist.csv](checklist.csv)
 - 安裝 Prompt 總覽：[install-prompts/](install-prompts/README.md)
+- 要裝哪些 Python、.NET、VS Code 套件：[environment-guide.md](environment-guide.md)
+- 安裝完成後，請執行 [環境檢查 Prompt](install-prompts/00-env-check.md)，它會列出完成狀態，並產生回報給老師的文字
 
 | 流水號 | 項目 | 安裝說明 | 完成條件 | 連結 | 安裝 Prompt |
 | --- | --- | --- | --- | --- | --- |
@@ -41,5 +43,5 @@
 
 ## 完成後
 
-請把「完成條件」的結果截圖，依主辦單位的通知回報。
+請執行 [環境檢查 Prompt](install-prompts/00-env-check.md)，把產生的「回報給老師」文字，依主辦單位的通知送出（也可附上「完成條件」的截圖）。
 一日班沒有隔天補裝環境的機會，建議開課前一週完成。
