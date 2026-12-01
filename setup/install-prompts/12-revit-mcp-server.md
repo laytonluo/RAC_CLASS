@@ -17,10 +17,24 @@
 請幫我安裝 Revit MCP Server（Claude 端），並註冊到 Claude。
 前置：我已完成清單 05（Node.js）與清單 11（Revit MCP 外掛）。
 1. 先問我：我現在用的是 Claude Code 還是 Claude Desktop。
-2. 閱讀清單 11 的外掛倉庫 README（https://github.com/mcp-servers-for-revit/revit-mcp-plugin），找出它搭配的 MCP Server 專案。找不到的話請告訴我，不要自己猜測網址。
+2. 閱讀清單 11 的外掛倉庫 README（https://github.com/mcp-servers-for-revit/revit-mcp-plugin），找出它搭配的 MCP Server 專案（可能與外掛在同一個倉庫，也可能是另一個倉庫，以 README 為準）。找不到的話請告訴我，不要自己猜測網址。
 3. 把該 Server 專案 git clone 到 C:\BIMCourse\mcp（資料夾不存在先問我）。
 4. 依該專案 README 安裝相依套件並建置（例如 npm install 與 npm run build，以 README 為準）。
-5. 用目前環境支援的方式註冊 MCP：Claude Code 使用 claude mcp add；Claude Desktop 對話則修改 claude_desktop_config.json，修改前先備份原檔並保留既有設定。不確定請先問我。
+5. 註冊 MCP（這一步最容易出錯，請照下列做法）：
+   a. 先找出該專案 README 提供的設定範例（command 與 args），把其中的路徑換成我電腦上的實際完整路徑。入口檔必須是實際存在的檔案（例如建置後的 build\index.js），請先確認它存在。
+   b. 如果我用 Claude Desktop：設定檔是 %APPDATA%\Claude\claude_desktop_config.json。先備份成同資料夾的 claude_desktop_config.backup.json。檔案已有內容時，只在 mcpServers 底下新增項目，保留既有設定；檔案不存在就建立。JSON 內的路徑，反斜線要寫成兩個，或改用斜線。寫完後用 JSON 解析驗證格式正確，再把最後內容給我看。
+   c. 如果我用 Claude Code：使用 claude mcp add <名稱> --scope user -- <command> <args>，完成後執行 claude mcp list 確認。
+   d. 請我完全結束 Claude（桌面版要連系統匣一起結束）後重新開啟，設定才會生效。
+   e. 不確定我用哪一種，或設定檔格式和預期不同時，先問我，不要硬改。
+   Revit MCP 的設定格式範例（實際以 README 為準，路徑要換成我電腦上的實際路徑）：
+   {
+     "mcpServers": {
+       "revit-mcp": {
+         "command": "node",
+         "args": ["<建置後的檔案完整路徑>\\build\\index.js"]
+       }
+     }
+   }
 6. 告訴我是否需要重開 Claude。接著請我開啟 Revit（外掛已啟動），再用「讀取 Revit 目前視圖名稱」測試。
 完成條件：在 Claude 輸入「讀取 Revit 目前視圖名稱」能得到回覆。
 

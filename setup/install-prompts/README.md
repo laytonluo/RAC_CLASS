@@ -26,3 +26,5 @@
 | 18 | RevitLookup | [18-revitlookup.md](18-revitlookup.md) |
 | 19 | Visual Studio Code | [19-vscode.md](19-vscode.md) |
 | 20 | netDxf | [20-netdxf.md](20-netdxf.md) |
+| 21 | AutoCAD SDK（ObjectARX，選用，進階） | [21-autocad-sdk.md](21-autocad-sdk.md) |
+| 22 | Revit SDK（選用，進階） | [22-revit-sdk.md](22-revit-sdk.md) |

@@ -21,7 +21,12 @@
 2. 在 C:\BIMCourse\mcp 底下 git clone 上面的倉庫（資料夾不存在先問我）。
 3. 先完整閱讀該倉庫的 README，依「安裝／設定」章節操作。需要的套件請依 README 指定的方式安裝，不要自行猜測。
 4. 若 README 要求在 AutoCAD 載入檔案（例如用 APPLOAD 載入 LISP），請一步一步引導我操作，並告訴我檔案的完整路徑。
-5. 用目前環境支援的方式註冊 MCP：Claude Code 使用 claude mcp add；Claude Desktop 對話則修改 claude_desktop_config.json，修改前先備份原檔並保留既有設定。不確定請先問我。
+5. 註冊 MCP（這一步最容易出錯，請照下列做法）：
+   a. 先找出該專案 README 提供的設定範例（command 與 args），把其中的路徑換成我電腦上的實際完整路徑。入口檔必須是實際存在的檔案（例如建置後的 build\index.js），請先確認它存在。
+   b. 如果我用 Claude Desktop：設定檔是 %APPDATA%\Claude\claude_desktop_config.json。先備份成同資料夾的 claude_desktop_config.backup.json。檔案已有內容時，只在 mcpServers 底下新增項目，保留既有設定；檔案不存在就建立。JSON 內的路徑，反斜線要寫成兩個，或改用斜線。寫完後用 JSON 解析驗證格式正確，再把最後內容給我看。
+   c. 如果我用 Claude Code：使用 claude mcp add <名稱> --scope user -- <command> <args>，完成後執行 claude mcp list 確認。
+   d. 請我完全結束 Claude（桌面版要連系統匣一起結束）後重新開啟，設定才會生效。
+   e. 不確定我用哪一種，或設定檔格式和預期不同時，先問我，不要硬改。
 6. 告訴我是否需要重開 Claude 或 AutoCAD。接著請我開啟 AutoCAD 並開一張圖，再用「列出目前圖面的所有圖層」測試。
 完成條件：在 Claude 輸入「列出目前圖面的所有圖層」能得到回覆。
 

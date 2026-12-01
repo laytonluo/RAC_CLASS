@@ -14,6 +14,8 @@
 | 範例專案 | 課程範例 | https://github.com/laytonluo/revit-mcp-create-plan-views |
 | RevitParameterInspector | 檢視 Revit 元件參數 | https://github.com/laytonluo/RevitParameterInspector |
 | netDxf | 讀寫 DXF 檔的 .NET 函式庫 | https://github.com/haplokuon/netdxf |
+| ObjectARX SDK（選用） | AutoCAD 開發套件（Autodesk 官方） | https://aps.autodesk.com/developer/overview/objectarx-autocad-sdk |
+| Revit SDK（選用） | Revit API 說明文件與範例（Autodesk 官方） | https://aps.autodesk.com/developer/overview/revit |
 | pyRevit | 在 Revit 中執行 Python 腳本 | https://github.com/pyrevitlabs/pyRevit |
 | RevitLookup | 檢視 Revit 元件屬性 | https://github.com/lookup-foundation/RevitLookup |
 | Git | 版本控制 | https://git-scm.com |
