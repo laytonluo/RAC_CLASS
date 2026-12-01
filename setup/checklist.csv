@@ -1,0 +1,21 @@
+﻿流水號,項目,安裝說明,完成條件,連結,安裝 Prompt
+01,Claude 帳號,需 Pro 版本以上，至 claude.ai 註冊並訂閱(或guest pass期限內),點選帳號顯示 Pro（或 Max）,https://claude.ai/,N/A
+02,Claude Code 程式,CLI或 DESKTOP都可以，課程以DESKTOP為主，安裝後登入同一個 Claude 帳號,終端機或桌面APP輸入 claude 能啟動，且能正常回覆,N/A,N/A
+03,Git,至官網下載或告訴CLAUDE要安裝GIT 會給CLI指令，安裝時全部用預設選項,終端機輸入 git --version 顯示版本號,https://git-scm.com,install-prompts/03-git.md
+04,GitHub 帳號,至 github.com 註冊,能登入，並成功 clone 一個測試專案,https://github.com,install-prompts/04-github-clone-test.md
+05,Node.js,下載 LTS 版安裝,終端機輸入 node -v 顯示版本號,https://nodejs.org/zh-tw/download,install-prompts/05-nodejs.md
+06,Python,下載 3.13或3.14 版安裝，安裝時勾選加入 PATH,終端機輸入 python --version 顯示版本號,https://www.python.org/downloads/,install-prompts/06-python.md
+07,AutoCAD,版本從2022-2026(2022-2024支援.NET1.8，2025-2026支援.NET8，2027支援.NET10),具有Autodesk 授權,N/A,N/A
+08,Revit,版本從2022-2026(2022-2024支援.NET1.8，2025-2026支援.NET8，2027支援.NET10),具有Autodesk 授權,N/A,N/A
+09,AutoCAD MCP,用 git clone 下載，再把倉庫附的安裝 Prompt 貼給 Claude Code 協助設定。,在 Claude 輸入「列出目前圖面的所有圖層」能得到回覆,https://github.com/puran-water/autocad-mcp,install-prompts/09-autocad-mcp.md
+10,AutoCAD MCP支援BIG5,用 git clone 下載，再把倉庫附的安裝 Prompt 貼給 Claude Code 協助設定。,圈選中文TEXT ID 請AI解析中文成功,https://github.com/laytonluo/AUTOCAD_MCP,install-prompts/10-autocad-mcp-big5.md
+11,Revit MCP 外掛（Revit 端）,透過CLAUDE安裝，或把 .addin 與 DLL 放入 %AppData%\Autodesk\Revit\Addins\版本年份,重開 Revit 無錯誤對話框，外掛出現在功能區,https://github.com/mcp-servers-for-revit/revit-mcp-plugin,install-prompts/11-revit-mcp-plugin.md
+12,Revit MCP Server（Claude 端）,clone 後依說明安裝相依套件並設定到 Claude,在 Claude 輸入「讀取 Revit 目前視圖名稱」能得到回覆,N/A,install-prompts/12-revit-mcp-server.md
+13,範例專案,git clone 到路徑中，建議不要中文與空白的資料夾，例如 C:\BIMCourse,資料夾內有 DWG、RVT、LISP、DLL、Skill 子資料夾,https://github.com/laytonluo/revit-mcp-create-plan-views,install-prompts/13-sample-project.md
+14,LISP 範例,下載的範例 LISP，用 APPLOAD 載入並可呼叫執行,載入無錯誤，指令列顯示載入訊息,https://github.com/laytonluo/RAC_CLASS,install-prompts/14-lisp-samples.md
+15,Skill 範例,把範例 Skill 資料夾複製到使用者目錄的 .claude\skills\,在 Claude Code 輸入 / 後能看到該 Skill 名稱,上課當天分享,N/A
+16,RevitParameterInspector,git clone 到路徑中，透過CLAUDE協助安裝到使用的REVIT版本中,Revit 增益集分頁出現RevitParameterInspector,https://github.com/laytonluo/RevitParameterInspector,install-prompts/16-revit-parameter-inspector.md
+17,PyRevit,至 pyRevit 官方 GitHub 的 Releases 頁下載安裝檔安裝,重開 Revit，功能區出現 pyRevit 分頁,https://github.com/pyrevitlabs/pyRevit,install-prompts/17-pyrevit.md
+18,RevitLookup,至其 GitHub 的 Releases 頁下載安裝,Revit 增益集分頁出現 RevitLookup,https://github.com/lookup-foundation/RevitLookup,install-prompts/18-revitlookup.md
+19,Visual Studio Code,至官網下載安裝,可啟動Visual Studio Code,https://code.visualstudio.com/download,install-prompts/19-vscode.md
+20,netDxf,用 git clone 下載，透過 CLAUDE 協助建置；或在自己的 C# 專案用 NuGet 加入（dotnet add package netDxf）,dotnet build 成功完成，沒有錯誤,https://github.com/haplokuon/netdxf,install-prompts/20-netdxf.md
