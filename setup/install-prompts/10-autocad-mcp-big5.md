@@ -24,7 +24,13 @@
 5. 若 README 要求在 AutoCAD 載入檔案，請一步一步引導我操作，並告訴我檔案的完整路徑。
 6. 註冊 MCP（這一步最容易出錯，請照下列做法）：
    a. 先找出該專案 README 提供的設定範例（command 與 args），把其中的路徑換成我電腦上的實際完整路徑。入口檔必須是實際存在的檔案（例如建置後的 build\index.js），請先確認它存在。
-   b. 如果我用 Claude Desktop：設定檔是 %APPDATA%\Claude\claude_desktop_config.json。先備份成同資料夾的 claude_desktop_config.backup.json。檔案已有內容時，只在 mcpServers 底下新增項目，保留既有設定；檔案不存在就建立。JSON 內的路徑，反斜線要寫成兩個，或改用斜線。寫完後用 JSON 解析驗證格式正確，再把最後內容給我看。
+   b. 如果我用 Claude Desktop：設定檔是 %APPDATA%\Claude\claude_desktop_config.json。
+      請直接用檔案工具操作，不要叫我手動複製貼上，步驟如下：
+      ① 用 Read 讀取目前設定檔；若檔案不存在，先建立內容為 {"mcpServers":{}} 的空白設定。
+      ② 備份：把目前內容寫入同資料夾的 claude_desktop_config.backup.json（已有備份則加上日期後綴避免覆蓋）。
+      ③ 在 mcpServers 底下新增本項目設定，保留其他既有項目不動；路徑的反斜線寫成兩個，或改用斜線。
+      ④ 用 Write/Edit 把合併後的 JSON 直接寫回原檔案。
+      ⑤ 在對話中顯示寫入後的完整 JSON，讓我確認內容正確後再繼續。
    c. 如果我用 Claude Code：使用 claude mcp add <名稱> --scope user -- <command> <args>，完成後執行 claude mcp list 確認。
    d. 請我完全結束 Claude（桌面版要連系統匣一起結束）後重新開啟，設定才會生效。
    e. 不確定我用哪一種，或設定檔格式和預期不同時，先問我，不要硬改。
