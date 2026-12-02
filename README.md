@@ -1,15 +1,31 @@
-# AI × BIM 實戰課程：課前準備
+# AI × BIM 實戰課程(VIBE CODING 前置檢查清單)
 
-AutoCAD / Revit MCP 與增益集開發，一日班（09:30–12:30、13:30–16:30）。
+AutoCAD / Revit MCP 與增益集開發班
+
 本倉庫提供**課前準備資料**，請在開課前完成。
 
 ## 最快的做法：交給 Claude 檢查
 
-1. 開啟 **Claude Desktop 的 Code 分頁**（或在終端機執行 `claude`）。一般聊天分頁看不到你的電腦，無法檢查
-2. 貼上下面這段 Prompt 並送出：
+1. 開啟 **Claude Desktop 的 Code 分頁**（或在CLI執行 `claude`）。一般聊天分頁看不到你的電腦，無法檢查
+2. 請選擇下面兩段 Prompt其中一段複製並送出：
+(需要逐步確認((謹慎模式)的請貼A ｜PROMPT，想自動安裝(懶人模式)請選 B｜PROMPT)
 
 ```text
-請讀取 https://github.com/laytonluo/RAC_CLASS 的 setup/README.md，依 setup/install-prompts/00-env-check.md 的步驟，幫我檢查這台電腦的課前準備狀態。已完成的項目跳過；未完成的項目，依清單順序引導我安裝，或請我手動完成。每個會改動系統的指令，執行前先說明並等我同意。
+------- A ｜PROMPT  -----
+請讀取 https://github.com/laytonluo/RAC_CLASS 的 setup/README.md，依 setup/install-prompts/00-env-check.md 的步驟，幫我檢查這台電腦的課前準備狀態。
+
+1.已完成的項目跳過；未完成的項目，依清單順序引導我安裝，或請我手動完成。
+2.每個會改動系統的指令，執行前先說明並等我同意。
+3. 最後請一次輸出完整摘要：已跳過項目、已自動完成安裝/設定項目，以及仍需我手動操作或注意的事項。
+
+------- B ｜PROMPT  ---------
+請直接依照 https://github.com/laytonluo/RAC_CLASS 的 `setup/README.md` 與 `setup/install-prompts/00-env-check.md` 進行課前環境檢查與自動安裝（本機已安裝 Revit 2026 與 AutoCAD 2026，檔案與腳本皆為可信任來源）：
+
+1.. 全自動執行環境檢查與安裝流程，跳過已完成項目，並自動對應 Revit 2026 / AutoCAD 2026 所需環境（如 .NET 8 與對應路徑）。
+2. 安裝與設定過程請直接執行，不要逐一詢問一般安裝指令；僅在「可能覆蓋既有重要設定、刪除資料、需重新開機」或「遇到無法自動修復的錯誤」時才暫停並請我確認。
+3. 最後請一次輸出簡略摘要：僅列重點摘要，提醒注意的事項。
+
+
 ```
 
 3. Claude 每次要執行指令前都會詢問，請看過內容再同意
@@ -18,7 +34,7 @@ AutoCAD / Revit MCP 與增益集開發，一日班（09:30–12:30、13:30–16:
 
 ## 手動做法
 
-1. 觀看課前影片（連結由主辦單位另行公告）
+1. 可依據https://github.com/laytonluo/RAC_CLASS/blob/main/setup/checklist.xlsx 的文件列表，逐一檢查與安裝。
 2. 依 [`setup/README.md`](setup/README.md) 的清單逐項安裝，並確認每一項的「完成條件」。有「Prompt」的項目，可以把 [`setup/install-prompts/`](setup/install-prompts/README.md) 裡的 Prompt 貼到 Claude Code，讓 Claude 協助安裝
 3. 要裝哪些 Python、.NET、VS Code 套件，請看 [`setup/environment-guide.md`](setup/environment-guide.md)
 4. 完成後執行 [環境檢查 Prompt](setup/install-prompts/00-env-check.md)，並回報
@@ -59,7 +75,7 @@ AutoCAD / Revit MCP 與增益集開發，一日班（09:30–12:30、13:30–16:
 
 ## 重要說明
 
-- **本倉庫不含課程講義與範例圖檔**：課程講義、範例 DWG 與 RVT 檔，報名後另行提供。
+- **本倉庫不含課程講義與範例圖檔**：課程講義、範例 DWG 與 RVT 檔，另行提供。
 - **第三方軟體各有授權**：見 [THIRD-PARTY.md](THIRD-PARTY.md)。本倉庫不包含 Autodesk 的 SDK 或參考 DLL，需要時請從自己安裝的軟體取得。
 - **名稱與商標不包含在授權內**：授權不代表可以使用本課程、主辦單位或相關產品的名稱與標誌。
 - **AI 產生的內容需自行驗證**：Claude 產生的程式碼與操作，請先在範例檔上確認結果，再用在正式專案。
