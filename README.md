@@ -17,6 +17,9 @@ AutoCAD / Revit MCP 與增益集開發班
 1.已完成的項目跳過；未完成的項目，依清單順序引導我安裝，或請我手動完成。
 2.每個會改動系統的指令，執行前先說明並等我同意。
 3. 最後請一次輸出完整摘要：已跳過項目、已自動完成安裝/設定項目，以及仍需我手動操作或注意的事項。
+```
+
+```text
 
 ------- B ｜PROMPT  ---------
 請直接依照 https://github.com/laytonluo/RAC_CLASS 的 `setup/README.md` 與 `setup/install-prompts/00-env-check.md` 進行課前環境檢查與自動安裝（本機已安裝 Revit 2026 與 AutoCAD 2026，檔案與腳本皆為可信任來源）：
