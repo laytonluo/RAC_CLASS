@@ -24,9 +24,17 @@
    - Git、Node.js、Python、VS Code：版本號。
    - AutoCAD、Revit：是否已安裝，以及年份（查 C:\Program Files\Autodesk 底下的資料夾名稱）。
    - PyRevit、RevitLookup、RevitParameterInspector：安裝資料夾或 Addins 資料夾是否存在。
-   - AutoCAD MCP、Revit MCP：Claude 設定檔（%APPDATA%\Claude\claude_desktop_config.json）是否有對應的 mcpServers 項目，只回報項目名稱，不要顯示其他設定內容；Claude Code 則執行 claude mcp list。
+   - AutoCAD MCP、Revit MCP：依下列兩層依序偵測——
+     （層一）讀取 %APPDATA%\Claude\claude_desktop_config.json，確認 mcpServers 底下是否有 autocad-mcp 與 revit-mcp 的項目；只回報名稱，不顯示其他設定內容。
+     （層二）檢查這個 Claude Code Session 目前載入的工具清單，確認是否已出現對應的 MCP 工具（例如 revit-mcp 工具群、autocad-mcp 工具群）。
+     兩層都通過（設定檔有寫 + 工具清單有載入）→ 判定為「已安裝且已連線」，進入步驟 3A。
+     任一層未通過 → 判定為「未安裝或連線失敗」，進入步驟 3B。
    - 範例專案與 LISP 範例：C:\BIMCourse 底下是否已有 clone 的資料夾。
-3. 無法用指令判斷的項目（Claude 帳號方案、GitHub 帳號、MCP 實際連線、授權狀態），請逐項問我，一次一題，並提供選項讓我選。需要 AutoCAD 或 Revit 開啟才能測的連線，請先問我是否已開啟。
+3. 無法用指令判斷的項目（Claude 帳號方案、GitHub 帳號、授權狀態），請逐項問我，一次一題，並提供選項讓我選。
+3A. MCP 已安裝且已連線（兩層皆通過）：請我確認 AutoCAD 或 Revit 是否已開啟，再用 MCP 工具實際呼叫一次（例如讀取目前文件名稱或模型版本），以驗證端對端連線正常。若呼叫成功，標示為「已完成」；若失敗，改進入 3B。
+3B. MCP 未安裝或連線失敗：先問我想要哪種協助——
+     (a) 從頭安裝：引導我依照 install-prompts 資料夾內對應的安裝 Prompt（09-autocad-mcp.md、11-revit-mcp-addin.md、12-revit-mcp-server.md）逐步安裝。
+     (b) 障礙排除：請我描述錯誤訊息或現象，逐步協助診斷（例如 JSON 路徑錯誤、addin 未正確放置、Server 未啟動等）。
 4. 輸出一張狀態表，欄位：流水號、項目、狀態（已完成／未完成／無法判斷）、依據（版本號或原因，一句話）。選用項目（清單標示選用的）與必要項目分開列。
 5. 在表格下方列出「建議下一步」：未完成的必要項目，依清單順序，並指出該貼哪一份安裝 Prompt（install-prompts 資料夾內對應的檔案）。
 6. 讀取 setup/environment-guide.md，依我的情況（先問我是否要自己編譯 C# 增益集）告訴我 Python、.NET、VS Code 套件哪些需要、哪些可以不裝。
