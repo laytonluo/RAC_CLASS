@@ -27,5 +27,6 @@
 | 18 | RevitLookup | [18-revitlookup.md](18-revitlookup.md) |
 | 19 | Visual Studio Code | [19-vscode.md](19-vscode.md) |
 | 20 | netDxf | [20-netdxf.md](20-netdxf.md) |
-| 21 | AutoCAD SDK（ObjectARX，選用，進階） | [21-autocad-sdk.md](21-autocad-sdk.md) |
-| 22 | Revit SDK（選用，進階） | [22-revit-sdk.md](22-revit-sdk.md) |
+| 21 | AutoCAD SDK（ObjectARX，選用，僅 C++） | [21-autocad-sdk.md](21-autocad-sdk.md) |
+| 22 | Revit SDK（建議，Revit API 開發者） | [22-revit-sdk.md](22-revit-sdk.md) |
+| 23 | C# 建置環境（.NET SDK，AI 代為編譯用） | [23-dotnet-build.md](23-dotnet-build.md) |

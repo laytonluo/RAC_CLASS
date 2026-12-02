@@ -30,9 +30,10 @@
 | 18 | RevitLookup | 至其 GitHub 的 Releases 頁下載安裝 | Revit 增益集分頁出現 RevitLookup | [github.com/lookup-foundation/RevitLookup](https://github.com/lookup-foundation/RevitLookup) | [Prompt](install-prompts/18-revitlookup.md) |
 | 19 | Visual Studio Code | 至官網下載安裝 | 可啟動Visual Studio Code | [code.visualstudio.com/download](https://code.visualstudio.com/download) | [Prompt](install-prompts/19-vscode.md) |
 | 20 | netDxf | 用 git clone 下載，透過 CLAUDE 協助建置；或在自己的 C# 專案用 NuGet 加入（dotnet add package netDxf）。注意：netDxf 讀寫的是 DXF 檔，DWG 需先另存成 DXF | dotnet build 成功完成，沒有錯誤 | [github.com/haplokuon/netdxf](https://github.com/haplokuon/netdxf) | [Prompt](install-prompts/20-netdxf.md) |
-| 21 | AutoCAD SDK（ObjectARX，選用，進階） | 僅在需要開發 C++ ObjectARX 或查閱完整 API 文件時才需要。至 Autodesk 官方頁面閱讀並接受授權後，下載自解壓縮檔，解壓縮到沒有中文與空白的路徑（建議 C:\BIMCourse\sdk\ObjectARX_年份） | 解壓縮後的資料夾內有 inc 與 docs 子資料夾 | [aps.autodesk.com/developer/overview/objectarx-autocad-sdk](https://aps.autodesk.com/developer/overview/objectarx-autocad-sdk) | [Prompt](install-prompts/21-autocad-sdk.md) |
-| 22 | Revit SDK（選用，進階） | 安裝 Revit 時可在「工具與公用程式」選裝，或到 Autodesk 官方頁面下載與 Revit 年份相符的 SDK。內含 API 說明文件與範例 | SDK 資料夾內有 Samples 資料夾與 API 說明文件 | [aps.autodesk.com/developer/overview/revit](https://aps.autodesk.com/developer/overview/revit) | [Prompt](install-prompts/22-revit-sdk.md) |
-| 23 | 環境檢查與回報給老師 | 全部安裝完成後，在 Claude Desktop 的 Code 分頁貼上環境檢查 Prompt。Claude 會逐項檢查並列出狀態，最後產生回報文字 | 取得狀態表與「回報給老師」文字，並以 Email 寄給講師 | [github.com/laytonluo/RAC_CLASS/tree/main/setup](https://github.com/laytonluo/RAC_CLASS/tree/main/setup) | [Prompt](install-prompts/00-env-check.md) |
+| 21 | AutoCAD SDK（ObjectARX，選用，僅 C++） | 選用：只有要寫 C++（ObjectARX）時才需要，用 Claude 開發 C# 增益集不需要。至 Autodesk 官方頁面閱讀並接受授權後，下載自解壓縮檔，解壓縮到沒有中文與空白的路徑（建議 C:\BIMCourse\sdk\ObjectARX_年份） | 解壓縮後的資料夾內有 inc 與 docs 子資料夾 | [aps.autodesk.com/developer/overview/objectarx-autocad-sdk](https://aps.autodesk.com/developer/overview/objectarx-autocad-sdk) | [Prompt](install-prompts/21-autocad-sdk.md) |
+| 22 | Revit SDK（建議，Revit API 開發者） | 建議（要做 Revit API 開發者）：內含 API 說明文件與官方範例，可讓 Claude 查閱。安裝 Revit 時可在「工具與公用程式」選裝，或到 Autodesk 官方頁面下載與 Revit 年份相符的 SDK | SDK 資料夾內有 Samples 資料夾與 API 說明文件 | [aps.autodesk.com/developer/overview/revit](https://aps.autodesk.com/developer/overview/revit) | [Prompt](install-prompts/22-revit-sdk.md) |
+| 23 | C# 建置環境（.NET SDK，AI 代為編譯用） | 學員不自己編譯，但 Claude 要在你的電腦上編譯增益集，所以需要 .NET SDK。依 AutoCAD／Revit 年份：2022-2024 用 net48、2025-2026 用 .NET 8、2027 用 .NET 10，只裝需要的版本 | dotnet --list-sdks 顯示符合軟體年份的 SDK，且測試專案 dotnet build 成功 | [dotnet.microsoft.com/download](https://dotnet.microsoft.com/download) | [Prompt](install-prompts/23-dotnet-build.md) |
+| 24 | 環境檢查與回報給老師 | 全部安裝完成後，在 Claude Desktop 的 Code 分頁貼上環境檢查 Prompt。Claude 會逐項檢查並列出狀態，最後產生回報文字 | 取得狀態表與「回報給老師」文字，並以 Email 寄給講師 | [github.com/laytonluo/RAC_CLASS/tree/main/setup](https://github.com/laytonluo/RAC_CLASS/tree/main/setup) | [Prompt](install-prompts/00-env-check.md) |
 
 ## 建議順序
 
@@ -40,8 +41,9 @@
 2. 設計軟體：07、08
 3. MCP 連線：09 到 12（AutoCAD MCP 與 Revit MCP）
 4. 範例與工具：13 到 18、20
-5. 選用、進階（課程不一定需要）：21、22
-6. 全部完成後：23（環境檢查與回報）
+5. 用 Claude 開發 C# 增益集：23（C# 建置環境，必要）、22（Revit SDK，建議）
+6. 選用：21（ObjectARX，只有寫 C++ 才需要）
+7. 全部完成後：24（環境檢查與回報）
 
 ## 完成後
 

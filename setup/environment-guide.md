@@ -8,8 +8,8 @@
 | 你的情況 | 需要 | 不需要 |
 | --- | --- | --- |
 | A. 只參加課程：用 MCP、載入講師給的 LISP 與 DLL、用 PyRevit 做 Revit 按鈕 | Python 3.1x 一套（AutoCAD MCP 使用）、Node.js LTS（Revit MCP 使用）、VS Code（選用，編輯腳本） | .NET SDK、Visual Studio、ObjectARX SDK |
-| B. 課後要自己開發 AutoCAD 增益集按鈕（C# 編譯成 DLL） | 在 A 之外，加上 C# 開發環境與對應版本的 .NET（見下表） | ObjectARX（C++）SDK，除非要寫 C++ |
-| C. 課後要自己開發 Revit 的 C# 增益集 | 同 B，另需 Revit 的 RevitAPI.dll（來自已安裝的 Revit） | Revit SDK 非必要，只是附有範例與說明 |
+| B. 用 Claude 開發 AutoCAD 增益集按鈕（Claude 代為編譯 C#） | 在 A 之外，加上 .NET SDK（清單第 23 項，見下表）。你不用自己寫或編譯，但 Claude 要在你的電腦上編譯 | ObjectARX（C++）SDK，除非要寫 C++ |
+| C. 用 Claude 開發 Revit 的 C# 增益集 | 同 B，另需 Revit 的 RevitAPI.dll（來自已安裝的 Revit） | Revit SDK 非必要，但建議安裝，附有範例與說明，可讓 Claude 查閱 |
 
 **Python 是 AutoCAD MCP 需要的，不是 PyRevit 需要的。** 請 AI 產生的 PyRevit 腳本，由 PyRevit 自帶的引擎執行；但課程要用 Prompt 操作 AutoCAD（AutoCAD MCP，Python 專案），所以清單第 06 項的 Python 仍要安裝。
 
@@ -22,7 +22,7 @@
 - PyRevit 內建的 CPython 版本會隨 PyRevit 版本變動，並不一定等於你系統安裝的版本。要確認時，在終端機執行 `pyrevit env` 查看。
 - 因此：只用 PyRevit 時，系統 Python 版本不用和 PyRevit 完全一致，但裝了套件卻找不到時，先檢查引擎與 `PYTHONPATH`。
 
-## 要自己編譯 C# 增益集時（情況 B、C）
+## 開發 C# 增益集時（情況 B、C；由 Claude 代為編譯）
 
 目標框架依 AutoCAD／Revit 的年份決定：
 

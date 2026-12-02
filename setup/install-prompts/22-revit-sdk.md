@@ -1,6 +1,6 @@
-# 22 Revit SDK（選用，進階）：安裝 Prompt
+# 22 Revit SDK（建議，Revit API 開發者）：安裝 Prompt
 
-- 對應清單項目：22 Revit SDK（選用，進階）
+- 對應清單項目：22 Revit SDK（建議，Revit API 開發者）
 - 官方／來源：https://aps.autodesk.com/developer/overview/revit
 - 完成條件：SDK 資料夾內有 Samples 資料夾與 API 說明文件
 
