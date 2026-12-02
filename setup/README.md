@@ -32,6 +32,7 @@
 | 20 | netDxf | 用 git clone 下載，透過 CLAUDE 協助建置；或在自己的 C# 專案用 NuGet 加入（dotnet add package netDxf）。注意：netDxf 讀寫的是 DXF 檔，DWG 需先另存成 DXF | dotnet build 成功完成，沒有錯誤 | [github.com/haplokuon/netdxf](https://github.com/haplokuon/netdxf) | [Prompt](install-prompts/20-netdxf.md) |
 | 21 | AutoCAD SDK（ObjectARX，選用，進階） | 僅在需要開發 C++ ObjectARX 或查閱完整 API 文件時才需要。至 Autodesk 官方頁面閱讀並接受授權後，下載自解壓縮檔，解壓縮到沒有中文與空白的路徑（建議 C:\BIMCourse\sdk\ObjectARX_年份） | 解壓縮後的資料夾內有 inc 與 docs 子資料夾 | [aps.autodesk.com/developer/overview/objectarx-autocad-sdk](https://aps.autodesk.com/developer/overview/objectarx-autocad-sdk) | [Prompt](install-prompts/21-autocad-sdk.md) |
 | 22 | Revit SDK（選用，進階） | 安裝 Revit 時可在「工具與公用程式」選裝，或到 Autodesk 官方頁面下載與 Revit 年份相符的 SDK。內含 API 說明文件與範例 | SDK 資料夾內有 Samples 資料夾與 API 說明文件 | [aps.autodesk.com/developer/overview/revit](https://aps.autodesk.com/developer/overview/revit) | [Prompt](install-prompts/22-revit-sdk.md) |
+| 23 | 環境檢查與回報給老師 | 全部安裝完成後，在 Claude Desktop 的 Code 分頁貼上環境檢查 Prompt。Claude 會逐項檢查並列出狀態，最後產生回報文字 | 取得狀態表與「回報給老師」文字，並以 Email 寄給講師 | [github.com/laytonluo/RAC_CLASS/tree/main/setup](https://github.com/laytonluo/RAC_CLASS/tree/main/setup) | [Prompt](install-prompts/00-env-check.md) |
 
 ## 建議順序
 
@@ -40,6 +41,7 @@
 3. MCP 連線：09 到 12（AutoCAD MCP 與 Revit MCP）
 4. 範例與工具：13 到 18、20
 5. 選用、進階（課程不一定需要）：21、22
+6. 全部完成後：23（環境檢查與回報）
 
 ## 完成後
 

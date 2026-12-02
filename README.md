@@ -1,13 +1,27 @@
 # AI × BIM 實戰課程：課前準備
 
 AutoCAD / Revit MCP 與增益集開發，一日班（09:30–12:30、13:30–16:30）。
-本倉庫提供**課前準備資料**，請在開課前完成。課前影片與回報表的連結，將由主辦單位另行公告。
+本倉庫提供**課前準備資料**，請在開課前完成。
 
-## 開始之前，三個步驟
+## 最快的做法：交給 Claude 檢查
 
-1. 觀看課前影片
+1. 開啟 **Claude Desktop 的 Code 分頁**（或在終端機執行 `claude`）。一般聊天分頁看不到你的電腦，無法檢查
+2. 貼上下面這段 Prompt 並送出：
+
+```text
+請讀取 https://github.com/laytonluo/RAC_CLASS 的 setup/README.md，依 setup/install-prompts/00-env-check.md 的步驟，幫我檢查這台電腦的課前準備狀態。已完成的項目跳過；未完成的項目，依清單順序引導我安裝，或請我手動完成。每個會改動系統的指令，執行前先說明並等我同意。
+```
+
+3. Claude 每次要執行指令前都會詢問，請看過內容再同意
+4. 帳號登入、Autodesk 授權與管理員權限視窗，需要你自己操作，Claude 會提示你
+5. 最後 Claude 會產生一段「回報給老師」的文字，請依主辦單位的通知送出
+
+## 手動做法
+
+1. 觀看課前影片（連結由主辦單位另行公告）
 2. 依 [`setup/README.md`](setup/README.md) 的清單逐項安裝，並確認每一項的「完成條件」。有「Prompt」的項目，可以把 [`setup/install-prompts/`](setup/install-prompts/README.md) 裡的 Prompt 貼到 Claude Code，讓 Claude 協助安裝
-3. 填寫環境回報表，附上完成條件的截圖
+3. 要裝哪些 Python、.NET、VS Code 套件，請看 [`setup/environment-guide.md`](setup/environment-guide.md)
+4. 完成後執行 [環境檢查 Prompt](setup/install-prompts/00-env-check.md)，並回報
 
 建議在開課前一週完成。一日班沒有隔天補裝環境的機會，現場排錯時間很有限。
 
@@ -23,6 +37,7 @@ AutoCAD / Revit MCP 與增益集開發，一日班（09:30–12:30、13:30–16:
 │   ├─ README.md            安裝清單（逐條陳列）
 │   ├─ checklist.xlsx       清單（Excel）
 │   ├─ checklist.csv        清單（CSV）
+│   ├─ environment-guide.md Python／.NET／VS Code 該裝哪些
 │   └─ install-prompts/     各項目的安裝 Prompt
 ├─ templates/               可直接複製使用的範本
 │   ├─ CLAUDE.md            課程用專案規則
