@@ -1,6 +1,6 @@
-# 21 AutoCAD SDK（ObjectARX，選用，進階）：安裝 Prompt
+# 21 AutoCAD SDK（ObjectARX，選用，僅 C++）：安裝 Prompt
 
-- 對應清單項目：21 AutoCAD SDK（ObjectARX，選用，進階）
+- 對應清單項目：21 AutoCAD SDK（ObjectARX，選用，僅 C++）
 - 官方／來源：https://aps.autodesk.com/developer/overview/objectarx-autocad-sdk
 - 完成條件：解壓縮後的資料夾內有 inc 與 docs 子資料夾
 
