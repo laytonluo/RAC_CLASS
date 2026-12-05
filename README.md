@@ -2,7 +2,15 @@
 
 AutoCAD / Revit MCP 與增益集開發班
 
-本倉庫提供**課前準備資料**，請在開課前完成。
+本倉庫提供**課前準備資料**（請在開課前完成）與**上課教材下載**。
+
+## 上課教材下載
+
+**[⬇ 下載 Lesson.rar](https://github.com/laytonluo/RAC_CLASS/releases/download/course-materials/Lesson.rar)**（約 64 MB，含講義 Prompt、SKILL、範例 DWG／RVT）
+
+- 用 WinRAR 或 7-Zip 解壓縮
+- 解壓密碼由講師於課堂提供
+- 版本說明見 [Release 頁面](https://github.com/laytonluo/RAC_CLASS/releases/tag/course-materials)
 
 ## 最快的做法：交給 Claude 檢查
 
@@ -78,7 +86,7 @@ AutoCAD / Revit MCP 與增益集開發班
 
 ## 重要說明
 
-- **本倉庫不含課程講義與範例圖檔**：課程講義、範例 DWG 與 RVT 檔，另行提供。
+- **課程教材以 Release 附件提供**：講義、範例 DWG 與 RVT 檔不在倉庫檔案內，請從上方「上課教材下載」取得。
 - **第三方軟體各有授權**：見 [THIRD-PARTY.md](THIRD-PARTY.md)。本倉庫不包含 Autodesk 的 SDK 或參考 DLL，需要時請從自己安裝的軟體取得。
 - **名稱與商標不包含在授權內**：授權不代表可以使用本課程、主辦單位或相關產品的名稱與標誌。
 - **AI 產生的內容需自行驗證**：Claude 產生的程式碼與操作，請先在範例檔上確認結果，再用在正式專案。
