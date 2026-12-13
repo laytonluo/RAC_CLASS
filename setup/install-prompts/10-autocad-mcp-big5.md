@@ -1,7 +1,7 @@
 # 10 AutoCAD MCP支援BIG5：安裝 Prompt
 
 - 對應清單項目：10 AutoCAD MCP支援BIG5
-- 官方／來源：https://github.com/laytonluo/AUTOCAD_MCP
+- 官方／來源：https://github.com/laytonluo/AUTOCAD_MCP_BIG5
 - 完成條件：圈選中文TEXT ID 請AI解析中文成功
 
 ## 使用方式
@@ -14,27 +14,22 @@
 ## Prompt
 
 ```text
-請幫我安裝並設定支援 BIG5 中文的 AutoCAD MCP。
-來源：https://github.com/laytonluo/AUTOCAD_MCP
-前置：我已安裝 AutoCAD，並完成清單 03（Git）、05（Node.js）、06（Python）。
-1. 先問我：AutoCAD 的年份、我現在用的是 Claude Code 還是 Claude Desktop，以及我是否已安裝清單 09 的 AutoCAD MCP。
-2. 若已安裝清單 09 的版本，兩個 MCP 請使用不同的名稱註冊，並提醒我不要同時啟用，以免互相干擾。
-3. 在 C:\BIMCourse\mcp 底下 git clone 上面的倉庫（資料夾不存在先問我）。
-4. 先完整閱讀該倉庫的 README，依「安裝／設定」章節操作，不要自行猜測。
-5. 若 README 要求在 AutoCAD 載入檔案，請一步一步引導我操作，並告訴我檔案的完整路徑。
-6. 註冊 MCP（這一步最容易出錯，請照下列做法）：
-   a. 先找出該專案 README 提供的設定範例（command 與 args），把其中的路徑換成我電腦上的實際完整路徑。入口檔必須是實際存在的檔案（例如建置後的 build\index.js），請先確認它存在。
-   b. 如果我用 Claude Desktop：設定檔是 %APPDATA%\Claude\claude_desktop_config.json。
-      請直接用檔案工具操作，不要叫我手動複製貼上，步驟如下：
-      ① 用 Read 讀取目前設定檔；若檔案不存在，先建立內容為 {"mcpServers":{}} 的空白設定。
-      ② 備份：把目前內容寫入同資料夾的 claude_desktop_config.backup.json（已有備份則加上日期後綴避免覆蓋）。
-      ③ 在 mcpServers 底下新增本項目設定，保留其他既有項目不動；路徑的反斜線寫成兩個，或改用斜線。
-      ④ 用 Write/Edit 把合併後的 JSON 直接寫回原檔案。
-      ⑤ 在對話中顯示寫入後的完整 JSON，讓我確認內容正確後再繼續。
-   c. 如果我用 Claude Code：使用 claude mcp add <名稱> --scope user -- <command> <args>，完成後執行 claude mcp list 確認。
-   d. 請我完全結束 Claude（桌面版要連系統匣一起結束）後重新開啟，設定才會生效。
-   e. 不確定我用哪一種，或設定檔格式和預期不同時，先問我，不要硬改。
-7. 告訴我是否需要重開 Claude 或 AutoCAD，接著引導我測試：在 AutoCAD 圈選一個中文 TEXT，請你取得它的 ID 並解析內容。
+請幫我安裝「AutoCAD MCP 的 BIG5 中文修正」。
+說明：這不是另一個 MCP，而是一支修正腳本，要套用在清單 09 已安裝的 autocad-mcp 上，用來修正繁體中文（BIG5）亂碼。所以不要另外註冊第二個 MCP。
+來源：https://github.com/laytonluo/AUTOCAD_MCP_BIG5（目前只有 fix_autocad_mcp_big5.ps1，沒有 README）
+前置：我已完成清單 09（AutoCAD MCP）。
+1. 先找出我電腦上 autocad-mcp 的資料夾位置（預設在 C:\BIMCourse\mcp 底下）。找不到的話，請我先完成清單 09，不要在這裡重新安裝。
+2. 在 C:\BIMCourse\mcp 底下 git clone 上面的來源倉庫（資料夾不存在先問我）。
+3. 先完整閱讀 fix_autocad_mcp_big5.ps1，用白話告訴我它會修改哪些檔案（src\autocad_mcp\backends\file_ipc.py、src\autocad_mcp\client.py）與清除哪些快取資料夾，等我同意後才執行。
+4. 修改前先備份：把上面兩個檔案各複製一份成 .bak。
+5. 執行腳本，並明確指定 -RepoPath 為 autocad-mcp 的實際資料夾（不要使用腳本內的預設路徑）。
+6. 驗證修正真的套用（腳本即使沒有套用到，也可能印出成功訊息，所以請自己檢查）：
+   a. client.py 內的 json.dumps 有 ensure_ascii=False。
+   b. file_ipc.py 內有 _redecode_cjk，而且有地方「呼叫」它（不是只有定義）。
+   若 b 沒有被呼叫，代表腳本與目前的 autocad-mcp 版本不相容：請如實告訴我，不要宣稱完成，並提醒我把結果回報老師。需要時可從 .bak 還原。
+7. 請我完全結束 Claude（桌面版要連系統匣一起結束）後重新開啟。MCP 已在清單 09 註冊過，不需要再註冊。
+8. AutoCAD 的 MCP 是用 LISP 啟動：請我開啟 AutoCAD 並開一張含中文文字的圖，引導我載入 autocad-mcp 的 lisp-code\mcp_dispatch.lsp（命令列輸入 (load "完整路徑/lisp-code/mcp_dispatch.lsp")，路徑用斜線，請你寫好完整指令給我複製；也可用 APPLOAD）。
+9. 測試：在 AutoCAD 圈選一個中文 TEXT，請你取得它的 ID 並解析內容。
 完成條件：圈選中文 TEXT，AI 能取得 ID 並成功解析中文內容。
 
 共通規則：

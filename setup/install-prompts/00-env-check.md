@@ -29,11 +29,10 @@
      （層二）檢查這個 Claude Code Session 目前載入的工具清單，確認是否已出現對應的 MCP 工具（例如 revit-mcp 工具群、autocad-mcp 工具群）。
      兩層都通過（設定檔有寫 + 工具清單有載入）→ 判定為「已安裝且已連線」，進入步驟 3A。
      任一層未通過 → 判定為「未安裝或連線失敗」，進入步驟 3B。
-   - 範例專案與 LISP 範例：C:\BIMCourse 底下是否已有 clone 的資料夾。
 3. 無法用指令判斷的項目（Claude 帳號方案、GitHub 帳號、授權狀態），請逐項問我，一次一題，並提供選項讓我選。
-3A. MCP 已安裝且已連線（兩層皆通過）：請我確認 AutoCAD 或 Revit 是否已開啟，再用 MCP 工具實際呼叫一次（例如讀取目前文件名稱或模型版本），以驗證端對端連線正常。若呼叫成功，標示為「已完成」；若失敗，改進入 3B。
+3A. MCP 已安裝且已連線（兩層皆通過）：請我確認 AutoCAD 或 Revit 是否已開啟，並已啟動 MCP：Revit 功能區「增益集」的 Revit MCP Switch 顯示 On；AutoCAD 已載入 mcp_dispatch.lsp（每個圖面都要載入）。再依 https://github.com/laytonluo/RAC_CLASS/blob/main/setup/mcp-test.md 的測試 Prompt 實際呼叫一次，回報目前開啟的專案或圖檔名稱與軟體版本，以驗證端對端連線正常。若呼叫成功，標示為「已完成」；若失敗，改進入 3B。
 3B. MCP 未安裝或連線失敗：先問我想要哪種協助——
-     (a) 從頭安裝：引導我依照 install-prompts 資料夾內對應的安裝 Prompt（09-autocad-mcp.md、11-revit-mcp-addin.md、12-revit-mcp-server.md）逐步安裝。
+     (a) 從頭安裝：引導我依照 install-prompts 資料夾內對應的安裝 Prompt（09-autocad-mcp.md、10-autocad-mcp-big5.md、11-revit-mcp-plugin.md、12-revit-mcp-server.md）逐步安裝。
      (b) 障礙排除：請我描述錯誤訊息或現象，逐步協助診斷（例如 JSON 路徑錯誤、addin 未正確放置、Server 未啟動等）。
 4. 輸出一張狀態表，欄位：流水號、項目、狀態（已完成／未完成／無法判斷）、依據（版本號或原因，一句話）。選用項目（清單標示選用的）與必要項目分開列。
 5. 在表格下方列出「建議下一步」：未完成的必要項目，依清單順序，並指出該貼哪一份安裝 Prompt（install-prompts 資料夾內對應的檔案）。

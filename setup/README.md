@@ -6,6 +6,7 @@
 - 試算表版本：[checklist.xlsx](checklist.xlsx)、[checklist.csv](checklist.csv)
 - 安裝 Prompt 總覽：[install-prompts/](install-prompts/README.md)
 - 要裝哪些 Python、.NET、VS Code 套件：[environment-guide.md](environment-guide.md)
+- MCP 啟動方式與連線測試：[mcp-test.md](mcp-test.md)
 - 安裝完成後，請執行 [環境檢查 Prompt](install-prompts/00-env-check.md)，它會列出完成狀態，並產生回報給老師的文字
 
 | 流水號 | 項目 | 安裝說明 | 完成條件 | 連結 | 安裝 Prompt |
@@ -18,13 +19,10 @@
 | 06 | Python | 下載 3.13或3.14 版安裝，安裝時勾選加入 PATH | 終端機輸入 python --version 顯示版本號 | [www.python.org/downloads](https://www.python.org/downloads/) | [Prompt](install-prompts/06-python.md) |
 | 07 | AutoCAD | 版本從2022-2026(2022-2024支援.NET Framework 4.8，2025-2026支援.NET8，2027支援.NET10) | 具有Autodesk 授權 | — | — |
 | 08 | Revit | 版本從2022-2026(2022-2024支援.NET Framework 4.8，2025-2026支援.NET8，2027支援.NET10) | 具有Autodesk 授權 | — | — |
-| 09 | AutoCAD MCP | 用 git clone 下載，再把倉庫附的安裝 Prompt 貼給 Claude Code 協助設定。 | 在 Claude 輸入「列出目前圖面的所有圖層」能得到回覆 | [github.com/puran-water/autocad-mcp](https://github.com/puran-water/autocad-mcp) | [Prompt](install-prompts/09-autocad-mcp.md) |
-| 10 | AutoCAD MCP支援BIG5 | 用 git clone 下載，再把倉庫附的安裝 Prompt 貼給 Claude Code 協助設定。 | 圈選中文TEXT ID 請AI解析中文成功 | [github.com/laytonluo/AUTOCAD_MCP](https://github.com/laytonluo/AUTOCAD_MCP) | [Prompt](install-prompts/10-autocad-mcp-big5.md) |
-| 11 | Revit MCP 外掛（Revit 端） | 透過CLAUDE安裝，或把 .addin 與 DLL 放入 %AppData%\Autodesk\Revit\Addins\版本年份 | 重開 Revit 無錯誤對話框，外掛出現在功能區 | [github.com/mcp-servers-for-revit/revit-mcp-plugin](https://github.com/mcp-servers-for-revit/revit-mcp-plugin) | [Prompt](install-prompts/11-revit-mcp-plugin.md) |
-| 12 | Revit MCP Server（Claude 端） | clone 後依說明安裝相依套件並設定到 Claude | 在 Claude 輸入「讀取 Revit 目前視圖名稱」能得到回覆 | — | [Prompt](install-prompts/12-revit-mcp-server.md) |
-| 13 | 範例專案 | git clone 到路徑中，建議不要中文與空白的資料夾，例如 C:\BIMCourse | 資料夾內有 DWG、RVT、LISP、DLL、Skill 子資料夾 | [github.com/laytonluo/revit-mcp-create-plan-views](https://github.com/laytonluo/revit-mcp-create-plan-views) | [Prompt](install-prompts/13-sample-project.md) |
-| 14 | LISP 範例 | 下載的範例 LISP，用 APPLOAD 載入並可呼叫執行 | 載入無錯誤，指令列顯示載入訊息 | [github.com/laytonluo/RAC_CLASS](https://github.com/laytonluo/RAC_CLASS) | [Prompt](install-prompts/14-lisp-samples.md) |
-| 15 | Skill 範例 | 把範例 Skill 資料夾複製到使用者目錄的 .claude\skills\ | 在 Claude Code 輸入 / 後能看到該 Skill 名稱 | 上課當天分享 | — |
+| 09 | AutoCAD MCP | 用 git clone 下載，再把倉庫附的安裝 Prompt 貼給 Claude Code 協助設定。 | 在 Claude 輸入「列出目前圖面的所有圖層」能得到回覆；並依 mcp-test.md 的 AutoCAD 測試 Prompt，回報目前開啟的圖檔名稱與 AutoCAD 版本 | [github.com/puran-water/autocad-mcp](https://github.com/puran-water/autocad-mcp) | [Prompt](install-prompts/09-autocad-mcp.md) |
+| 10 | AutoCAD MCP支援BIG5 | 用 git clone 下載修正腳本，套用在清單 09 安裝的 autocad-mcp 上（不是另外註冊的 MCP），再依安裝 Prompt 驗證。 | 圈選中文TEXT ID 請AI解析中文成功 | [github.com/laytonluo/AUTOCAD_MCP_BIG5](https://github.com/laytonluo/AUTOCAD_MCP_BIG5) | [Prompt](install-prompts/10-autocad-mcp-big5.md) |
+| 11 | Revit MCP 外掛（Revit 端） | 透過CLAUDE安裝，或把 .addin 與 DLL 放入 %AppData%\Autodesk\Revit\Addins\版本年份 | 重開 Revit 無錯誤對話框；功能區「增益集」分頁出現 Revit MCP Switch 按鈕，且顯示 On（Listening on port 8080） | [github.com/mcp-servers-for-revit/revit-mcp-plugin](https://github.com/mcp-servers-for-revit/revit-mcp-plugin) | [Prompt](install-prompts/11-revit-mcp-plugin.md) |
+| 12 | Revit MCP Server（Claude 端） | clone 後依說明安裝相依套件並設定到 Claude | 依 mcp-test.md 的 Revit 測試 Prompt，Claude 能回報目前開啟的專案名稱與 Revit 版本 | — | [Prompt](install-prompts/12-revit-mcp-server.md) |
 | 16 | RevitParameterInspector | git clone 到路徑中，透過CLAUDE協助安裝到使用的REVIT版本中 | Revit 增益集分頁出現RevitParameterInspector | [github.com/laytonluo/RevitParameterInspector](https://github.com/laytonluo/RevitParameterInspector) | [Prompt](install-prompts/16-revit-parameter-inspector.md) |
 | 17 | PyRevit | 至 pyRevit 官方 GitHub 的 Releases 頁下載安裝檔安裝 | 重開 Revit，功能區出現 pyRevit 分頁 | [github.com/pyrevitlabs/pyRevit](https://github.com/pyrevitlabs/pyRevit) | [Prompt](install-prompts/17-pyrevit.md) |
 | 18 | RevitLookup | 至其 GitHub 的 Releases 頁下載安裝 | Revit 增益集分頁出現 RevitLookup | [github.com/lookup-foundation/RevitLookup](https://github.com/lookup-foundation/RevitLookup) | [Prompt](install-prompts/18-revitlookup.md) |
@@ -39,8 +37,8 @@
 
 1. 帳號與基礎工具：01 到 06、19
 2. 設計軟體：07、08
-3. MCP 連線：09 到 12（AutoCAD MCP 與 Revit MCP）
-4. 範例與工具：13 到 18、20
+3. MCP 連線：09 到 12（AutoCAD MCP 與 Revit MCP）。完成後依 [mcp-test.md](mcp-test.md) 啟動並測試（Revit 用增益集按鈕、AutoCAD 用 LISP）
+4. 工具：16 到 18、20（13 到 15 的範例專案、LISP 範例、Skill 範例暫不列入，改於課堂提供）
 5. 用 Claude 開發 C# 增益集：23（C# 建置環境，必要）、22（Revit SDK，建議）
 6. 選用：21（ObjectARX，只有寫 C++ 才需要）
 7. 全部完成後：24（環境檢查與回報）

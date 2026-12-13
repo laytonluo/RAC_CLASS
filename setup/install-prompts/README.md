@@ -20,8 +20,6 @@
 | 10 | AutoCAD MCP支援BIG5 | [10-autocad-mcp-big5.md](10-autocad-mcp-big5.md) |
 | 11 | Revit MCP 外掛（Revit 端） | [11-revit-mcp-plugin.md](11-revit-mcp-plugin.md) |
 | 12 | Revit MCP Server（Claude 端） | [12-revit-mcp-server.md](12-revit-mcp-server.md) |
-| 13 | 範例專案 | [13-sample-project.md](13-sample-project.md) |
-| 14 | LISP 範例 | [14-lisp-samples.md](14-lisp-samples.md) |
 | 16 | RevitParameterInspector | [16-revit-parameter-inspector.md](16-revit-parameter-inspector.md) |
 | 17 | PyRevit | [17-pyrevit.md](17-pyrevit.md) |
 | 18 | RevitLookup | [18-revitlookup.md](18-revitlookup.md) |

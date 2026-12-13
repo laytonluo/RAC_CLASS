@@ -2,7 +2,7 @@
 
 - 對應清單項目：09 AutoCAD MCP
 - 官方／來源：https://github.com/puran-water/autocad-mcp
-- 完成條件：在 Claude 輸入「列出目前圖面的所有圖層」能得到回覆
+- 完成條件：在 Claude 輸入「列出目前圖面的所有圖層」能得到回覆，且能回報目前開啟的圖檔名稱與 AutoCAD 版本
 
 ## 使用方式
 
@@ -33,8 +33,9 @@
    c. 如果我用 Claude Code：使用 claude mcp add <名稱> --scope user -- <command> <args>，完成後執行 claude mcp list 確認。
    d. 請我完全結束 Claude（桌面版要連系統匣一起結束）後重新開啟，設定才會生效。
    e. 不確定我用哪一種，或設定檔格式和預期不同時，先問我，不要硬改。
-6. 告訴我是否需要重開 Claude 或 AutoCAD。接著請我開啟 AutoCAD 並開一張圖，再用「列出目前圖面的所有圖層」測試。
-完成條件：在 Claude 輸入「列出目前圖面的所有圖層」能得到回覆。
+6. 告訴我是否需要重開 Claude。AutoCAD 的 MCP 是用 LISP 啟動：請我開啟 AutoCAD 並開一張圖，然後引導我載入 autocad-mcp 的 lisp-code\mcp_dispatch.lsp（在命令列輸入 (load "完整路徑/lisp-code/mcp_dispatch.lsp")，路徑用斜線；請你依實際位置寫好完整指令給我複製。也可以用 APPLOAD 載入）。每個新開的圖面都要再載入一次（以該專案 README 為準）。
+7. 載入後，用「列出目前圖面的所有圖層」測試，再依 https://github.com/laytonluo/RAC_CLASS/blob/main/setup/mcp-test.md 的 AutoCAD 測試 Prompt 驗證：回報目前開啟的圖檔名稱與 AutoCAD 版本。
+完成條件：在 Claude 輸入「列出目前圖面的所有圖層」能得到回覆，且能回報目前開啟的圖檔名稱與 AutoCAD 版本。
 
 共通規則：
 - 我的作業系統是 Windows，課程資料夾是 C:\BIMCourse（不存在的話，先問我，我同意後再建立）。

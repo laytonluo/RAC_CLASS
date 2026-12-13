@@ -24,17 +24,19 @@ AutoCAD / Revit MCP 與增益集開發班
 
 1.已完成的項目跳過；未完成的項目，依清單順序引導我安裝，或請我手動完成。
 2.每個會改動系統的指令，執行前先說明並等我同意。
-3. 最後請一次輸出完整摘要：已跳過項目、已自動完成安裝/設定項目，以及仍需我手動操作或注意的事項。
+3. 裝完 MCP 後，依 https://github.com/laytonluo/RAC_CLASS/blob/main/setup/mcp-test.md 提醒我啟動（Revit 按增益集的 Revit MCP Switch，AutoCAD 用 LISP 載入），並用文件內的測試 Prompt 驗證，回報專案或圖檔名稱與軟體版本。
+4. 最後請一次輸出完整摘要：已跳過項目、已自動完成安裝/設定項目，以及仍需我手動操作或注意的事項。
 ```
 
 ```text
 
 ------- B ｜PROMPT  ---------
-請直接依照 https://github.com/laytonluo/RAC_CLASS 的 `setup/README.md` 與 `setup/install-prompts/00-env-check.md` 進行課前環境檢查與自動安裝（本機已安裝 Revit 2026 與 AutoCAD 2026，檔案與腳本皆為可信任來源）：
+請直接依照 https://github.com/laytonluo/RAC_CLASS 的 `setup/README.md` 與 `setup/install-prompts/00-env-check.md` 進行課前環境檢查與自動安裝（檔案與腳本皆為可信任來源；請先偵測我本機安裝的 Revit 與 AutoCAD 年份）：
 
-1.. 全自動執行環境檢查與安裝流程，跳過已完成項目，並自動對應 Revit 2026 / AutoCAD 2026 所需環境（如 .NET 8 與對應路徑）。
+1.. 全自動執行環境檢查與安裝流程，跳過已完成項目，並自動對應我所安裝的 Revit／AutoCAD 年份所需環境（如 .NET 與對應路徑）。
 2. 安裝與設定過程請直接執行，不要逐一詢問一般安裝指令；僅在「可能覆蓋既有重要設定、刪除資料、需重新開機」或「遇到無法自動修復的錯誤」時才暫停並請我確認。
-3. 最後請一次輸出簡略摘要：僅列重點摘要，提醒注意的事項。
+3. 裝完 MCP 後，依 https://github.com/laytonluo/RAC_CLASS/blob/main/setup/mcp-test.md 提醒我啟動（Revit 按增益集的 Revit MCP Switch，AutoCAD 用 LISP 載入），並用文件內的測試 Prompt 驗證，回報專案或圖檔名稱與軟體版本。
+4. 最後請一次輸出簡略摘要：僅列重點摘要，提醒注意的事項。
 
 
 ```
@@ -65,6 +67,8 @@ AutoCAD / Revit MCP 與增益集開發班
 │   ├─ checklist.xlsx       清單（Excel）
 │   ├─ checklist.csv        清單（CSV）
 │   ├─ environment-guide.md Python／.NET／VS Code 該裝哪些
+│   ├─ mcp-test.md          MCP 啟動方式與連線測試
+│   ├─ images/              說明用圖片
 │   └─ install-prompts/     各項目的安裝 Prompt
 ├─ templates/               可直接複製使用的範本
 │   ├─ CLAUDE.md            課程用專案規則
