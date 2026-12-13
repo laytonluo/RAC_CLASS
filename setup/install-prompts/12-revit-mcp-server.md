@@ -2,7 +2,7 @@
 
 - 對應清單項目：12 Revit MCP Server（Claude 端）
 - 官方／來源：—
-- 完成條件：在 Claude 輸入「讀取 Revit 目前視圖名稱」能得到回覆
+- 完成條件：Claude 能回報目前開啟的專案名稱與 Revit 版本
 
 ## 使用方式
 
@@ -41,8 +41,9 @@
        }
      }
    }
-6. 告訴我是否需要重開 Claude。接著請我開啟 Revit（外掛已啟動），再用「讀取 Revit 目前視圖名稱」測試。
-完成條件：在 Claude 輸入「讀取 Revit 目前視圖名稱」能得到回覆。
+6. 告訴我是否需要重開 Claude。接著請我開啟 Revit 並開啟一個專案，到功能區「增益集」分頁，確認 Revit MCP Switch 顯示 On（Listening on port 8080）；不是 On 就點一下按鈕開啟。
+7. 依 https://github.com/laytonluo/RAC_CLASS/blob/main/setup/mcp-test.md 的 Revit 測試 Prompt 驗證：回報目前開啟的專案名稱、Revit 版本，以及作用中視圖。
+完成條件：Claude 能回報目前開啟的專案名稱與 Revit 版本。
 
 共通規則：
 - 我的作業系統是 Windows，課程資料夾是 C:\BIMCourse（不存在的話，先問我，我同意後再建立）。
