@@ -6,7 +6,7 @@ AutoCAD / Revit MCP 與增益集開發班
 
 ## 上課教材下載
 
-**[⬇ 下載 Lesson.rar](https://github.com/laytonluo/RAC_CLASS/releases/download/course-materials/Lesson.rar)**（約 64 MB，含講義 Prompt、SKILL、範例 DWG／RVT）
+**[⬇ 下載 Lesson.rar](https://github.com/laytonluo/RAC_CLASS/releases/download/course-materials/Lesson.rar)**（約 80 MB，2026-12-19 更新，含講義 Prompt、SKILL、範例 DWG／RVT）
 
 - 用 WinRAR 或 7-Zip 解壓縮
 - 解壓密碼由講師於課堂提供
