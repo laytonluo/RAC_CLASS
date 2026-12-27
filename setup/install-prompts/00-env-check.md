@@ -25,8 +25,8 @@
    - AutoCAD、Revit：是否已安裝，以及年份（查 C:\Program Files\Autodesk 底下的資料夾名稱）。
    - PyRevit、RevitLookup、RevitParameterInspector：安裝資料夾或 Addins 資料夾是否存在。
    - AutoCAD MCP、Revit MCP：依下列兩層依序偵測——
-     （層一）讀取 %APPDATA%\Claude\claude_desktop_config.json，確認 mcpServers 底下是否有 autocad-mcp 與 revit-mcp 的項目；只回報名稱，不顯示其他設定內容。
-     （層二）檢查這個 Claude Code Session 目前載入的工具清單，確認是否已出現對應的 MCP 工具（例如 revit-mcp 工具群、autocad-mcp 工具群）。
+     （層一）讀取 %APPDATA%\Claude\claude_desktop_config.json，確認 mcpServers 底下是否有 autocad-mcp 與 mcp-server-for-revit（舊版名稱 revit-mcp）的項目；只回報名稱，不顯示其他設定內容。
+     （層二）檢查這個 Claude Code Session 目前載入的工具清單，確認是否已出現對應的 MCP 工具（例如 mcp-server-for-revit（舊版 revit-mcp）工具群、autocad-mcp 工具群）。
      兩層都通過（設定檔有寫 + 工具清單有載入）→ 判定為「已安裝且已連線」，進入步驟 3A。
      任一層未通過 → 判定為「未安裝或連線失敗」，進入步驟 3B。
 3. 無法用指令判斷的項目（Claude 帳號方案、GitHub 帳號、授權狀態），請逐項問我，一次一題，並提供選項讓我選。

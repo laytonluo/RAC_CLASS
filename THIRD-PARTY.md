@@ -10,7 +10,7 @@
 | Revit | BIM 軟體 | Autodesk |
 | AutoCAD MCP | 讓 AI 操作 AutoCAD | https://github.com/puran-water/autocad-mcp |
 | AutoCAD MCP（支援 BIG5） | 讓 AI 操作 AutoCAD，支援 BIG5 中文 | https://github.com/laytonluo/AUTOCAD_MCP_BIG5 |
-| Revit MCP 外掛 | 讓 AI 操作 Revit（Revit 端） | https://github.com/mcp-servers-for-revit/revit-mcp-plugin |
+| Revit MCP 外掛 | 讓 AI 操作 Revit（Revit 端） | https://github.com/mcp-servers-for-revit/mcp-servers-for-revit |
 | RevitParameterInspector | 檢視 Revit 元件參數 | https://github.com/laytonluo/RevitParameterInspector |
 | netDxf | 讀寫 DXF 檔的 .NET 函式庫 | https://github.com/haplokuon/netdxf |
 | ObjectARX SDK（選用） | AutoCAD 開發套件（Autodesk 官方） | https://aps.autodesk.com/developer/overview/objectarx-autocad-sdk |
