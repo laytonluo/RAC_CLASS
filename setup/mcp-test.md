@@ -37,7 +37,7 @@
 請回報目前 Revit 開啟的專案文件名稱、Revit 版本，以及目前作用中視圖的名稱與 ViewType。只做查詢，不要修改模型。
 ```
 
-成功的樣子：Claude 呼叫 revit-mcp 的工具，回報專案名稱、Revit 版本與作用中視圖。
+成功的樣子：Claude 呼叫 Revit MCP (mcp-server-for-revit) 的工具，回報專案名稱、Revit 版本與作用中視圖。
 
 ![Revit 測試結果範例：回報文件名稱、Revit 版本與作用中視圖](images/mcp-test-result-revit.png)
 

@@ -1,8 +1,8 @@
 # 11 Revit MCP 外掛（Revit 端）：安裝 Prompt
 
 - 對應清單項目：11 Revit MCP 外掛（Revit 端）
-- 官方／來源：https://github.com/mcp-servers-for-revit/revit-mcp-plugin
-- 完成條件：重開 Revit 無錯誤對話框，功能區出現 Revit MCP Switch 按鈕，且顯示 On
+- 官方／來源：https://github.com/mcp-servers-for-revit/mcp-servers-for-revit
+- 完成條件：重開 Revit 無錯誤對話框，Revit MCP Plugin 面板出現 Revit MCP Switch 與 Settings 按鈕，且已開啟服務
 
 ## 使用方式
 
@@ -15,16 +15,17 @@
 
 ```text
 請幫我安裝 Revit MCP 外掛（Revit 端）。
-來源：https://github.com/mcp-servers-for-revit/revit-mcp-plugin
-前置：我已安裝 Revit。
+來源：https://github.com/mcp-servers-for-revit/mcp-servers-for-revit
+前置：我已安裝 Revit (2020～2026)。
 1. 先問我：Revit 的年份。並請我先關閉 Revit。
-2. 閱讀該倉庫的 README 與 Releases 頁面，找出與我的 Revit 年份相符的安裝檔或壓縮檔，把檔案名稱給我確認後再下載。
-3. 依 README 安裝：使用安裝程式，或把 .addin 與 DLL 放入 %AppData%\Autodesk\Revit\Addins\<我的 Revit 年份>。放入前先告訴我要放哪些檔案。
+2. 到該倉庫的 Releases 頁面，找出與我的 Revit 年份相符的 ZIP (檔名例如 mcp-servers-for-revit-v1.0.0-Revit2026.zip)，把檔案名稱給我確認後再下載。
+3. 解壓縮到 %AppData%\Autodesk\Revit\Addins\<我的 Revit 年份>\。放入前先告訴我要放哪些檔案；應包含 mcp-servers-for-revit.addin 與 revit_mcp_plugin 資料夾。
+   若裡面已有舊版 revit-mcp 外掛，先告訴我，不要直接覆蓋。
 4. 對放入的 DLL 與 .addin 執行 Unblock-File 解除封鎖，並列出最後資料夾內的檔案給我看。
 5. 請我開啟 Revit。第一次載入時 Revit 可能跳出安全性對話框，請引導我選擇「永遠載入（Always Load）」。
-6. 引導我確認功能區「增益集」分頁出現「Revit MCP Plugin」群組與「Revit MCP Switch」按鈕，且沒有錯誤對話框。
-7. 提醒我：Revit MCP 是用這個按鈕啟動。滑鼠停在按鈕上，顯示「MCP Server: On、Listening on port 8080」代表已啟動；如果不是 On，點一下按鈕開啟（再點一次會停止）。圖片說明見 https://github.com/laytonluo/RAC_CLASS/blob/main/setup/mcp-test.md。
-完成條件：重開 Revit 無錯誤對話框，功能區出現 Revit MCP Switch 按鈕，且顯示 On。
+6. 引導我在 Revit MCP Plugin 面板按 Settings，勾選要使用的指令後存檔。
+7. 提醒我：按 Revit MCP Switch 開啟服務（再按一次會停止），每次重開 Revit 都要確認一次。
+完成條件：重開 Revit 無錯誤對話框，面板出現 Revit MCP Switch 與 Settings 按鈕，且已開啟服務。
 
 共通規則：
 - 我的作業系統是 Windows，課程資料夾是 C:\BIMCourse（不存在的話，先問我，我同意後再建立）。
